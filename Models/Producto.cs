@@ -1,4 +1,4 @@
-﻿using System;
+﻿﻿using System;
 using System.Collections.Generic;
 
 namespace API.Models;
@@ -15,4 +15,8 @@ public partial class Producto
     public int CategoriaId { get; set; }
 
     public virtual Categoria? Categoria { get; set; }
+
+    public ICollection<Compra> Compras { get; set; } = new List<Compra>();
+
+
 }
