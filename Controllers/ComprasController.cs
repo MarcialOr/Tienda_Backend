@@ -31,18 +31,23 @@ namespace API.Controllers
 
             return compra;
         }
-
+        
         [HttpPost]
         public async Task<ActionResult<Compra>> PostCompra([FromBody] Compra compra)
         {
             if (compra == null || compra.ProductoId <= 0 || compra.Cantidad <= 0)
                 return BadRequest("Datos inválidos.");
 
+            // Evita que EF intente insertar el objeto Producto
+            compra.Producto = null;
+
             _context.Compras.Add(compra);
             await _context.SaveChangesAsync();
 
             return CreatedAtAction(nameof(GetCompra), new { id = compra.Id }, compra);
         }
+
+
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteCompra(int id)

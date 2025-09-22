@@ -19,6 +19,7 @@ namespace API.Data
         public virtual DbSet<Categoria> Categorias { get; set; }
         public virtual DbSet<Producto> Productos { get; set; }
         public virtual DbSet<Compra> Compras { get; set; }
+        public DbSet<Usuario> Usuarios { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code.
@@ -75,8 +76,29 @@ namespace API.Data
                     .HasConstraintName("fk_producto");
             });
 
+            modelBuilder.Entity<Usuario>(entity =>
+            {
+                
+                entity.HasKey(e => e.Id).HasName("usuarios_pkey");
+
+                entity.ToTable("usuarios");
+
+                entity.Property(e => e.Id).HasColumnName("id");
+                entity.Property(e => e.Nombre).HasColumnName("nombre")
+                .HasMaxLength(100);
+                entity.Property(e => e.Email).HasColumnName("email")
+                .HasMaxLength(100);
+                entity.Property(e => e.Password).HasColumnName("password")
+                .HasMaxLength(255);
+                entity.Property(e => e.Rol).HasColumnName("rol")
+                .HasMaxLength(50);
+
+            });
+
             OnModelCreatingPartial(modelBuilder);
         }
+
+        
 
         partial void OnModelCreatingPartial(ModelBuilder modelBuilder);
     }

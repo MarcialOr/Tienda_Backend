@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\marci\\Desktop\\marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj": {}
+    "C:\\Users\\marci\\Desktop\\Marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\marci\\Desktop\\marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj": {
+    "C:\\Users\\marci\\Desktop\\Marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\marci\\Desktop\\marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj",
+        "projectUniqueName": "C:\\Users\\marci\\Desktop\\Marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj",
         "projectName": "API",
-        "projectPath": "C:\\Users\\marci\\Desktop\\marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj",
+        "projectPath": "C:\\Users\\marci\\Desktop\\Marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj",
         "packagesPath": "C:\\Users\\marci\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\marci\\Desktop\\marcial\\Proyecto\\Entrevista\\Fullstack\\API\\obj\\",
+        "outputPath": "C:\\Users\\marci\\Desktop\\Marcial\\Proyecto\\Entrevista\\Fullstack\\API\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\marci\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -43,6 +43,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[8.0.20, )"

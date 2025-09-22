@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "XVR+kpij3PA=",
+  "dgSpecHash": "rC8h5pJ6/jo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\marci\\Desktop\\marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj",
+  "projectFilePath": "C:\\Users\\marci\\Desktop\\Marcial\\Proyecto\\Entrevista\\Fullstack\\API\\API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\marci\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\marci\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
+    "C:\\Users\\marci\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\marci\\.nuget\\packages\\humanizer\\2.14.1\\humanizer.2.14.1.nupkg.sha512",
     "C:\\Users\\marci\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\marci\\.nuget\\packages\\humanizer.core.af\\2.14.1\\humanizer.core.af.2.14.1.nupkg.sha512",
